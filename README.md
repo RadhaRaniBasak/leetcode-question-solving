@@ -67,6 +67,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0301-remove-invalid-parentheses) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Array
 |  |
 | ------- |
@@ -207,6 +208,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -227,6 +229,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Simulation
@@ -262,4 +265,12 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3411-maximum-subarray-with-equal-products) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
