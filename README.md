@@ -35,6 +35,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0037-sudoku-solver) |
 | [0301-remove-invalid-parentheses](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0301-remove-invalid-parentheses) |
 ## Bracket Sequences
 |  |
@@ -71,6 +72,7 @@
 ## Array
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0037-sudoku-solver) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1352-product-of-the-last-k-numbers) |
@@ -128,6 +130,7 @@
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0037-sudoku-solver](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0037-sudoku-solver) |
 | [2747-count-zero-request-servers](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/2747-count-zero-request-servers) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -205,6 +208,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0037-sudoku-solver) |
 | [3665-twisted-mirror-path-count](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Graph Theory
@@ -290,4 +294,12 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/2097-valid-arrangement-of-pairs) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
