@@ -12,6 +12,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/2409-count-days-spent-together) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -27,6 +28,7 @@
 | [0678-valid-parenthesis-string](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3665-twisted-mirror-path-count) |
