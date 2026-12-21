@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0022-generate-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0032-longest-valid-parentheses) |
@@ -77,6 +78,7 @@
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0014-longest-common-prefix) |
 | [0037-sudoku-solver](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0037-sudoku-solver) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -308,4 +310,8 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0037-sudoku-solver) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
