@@ -146,6 +146,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1352-product-of-the-last-k-numbers) |
@@ -316,4 +317,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0014-longest-common-prefix) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
