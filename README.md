@@ -80,6 +80,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0014-longest-common-prefix) |
 | [0037-sudoku-solver](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0037-sudoku-solver) |
+| [0041-first-missing-positive](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0041-first-missing-positive) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/1352-product-of-the-last-k-numbers) |
@@ -138,6 +139,7 @@
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0037-sudoku-solver](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0037-sudoku-solver) |
+| [0041-first-missing-positive](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/0041-first-missing-positive) |
 | [2747-count-zero-request-servers](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/2747-count-zero-request-servers) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RadhaRaniBasak/leetcode-question-solving/tree/master/3331-find-subtree-sizes-after-changes) |
